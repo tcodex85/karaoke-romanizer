@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.karaoke.diagnostic'; compileSdk 35
+ defaultConfig { applicationId 'com.karaoke.diagnostic'; minSdk 21; targetSdk 28; versionCode 1; versionName '0.1' }
+}

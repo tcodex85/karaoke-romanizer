@@ -1,0 +1,2 @@
+# Karaoke Diagnostic 0.1
+Uncompiled prototype for K-WAY MLXY30. No network permission, no song library access. Reports Android and displays, requests capture consent (does not capture frames), and tests a temporary overlay on the default display only. Does not romanise lyrics. Overlay stops after 60 seconds; uninstall to remove app. Build via GitHub Actions. Debug signed APK for testing only. Minimum Android 5.0. Target 28 for legacy compatibility. Not tested on hardware.
